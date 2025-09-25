@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Tabel Dasar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 40px;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            text-align: center; /* Pusatkan semua teks dalam tabel */
+        }
+        th, td {
+            padding: 12px 18px;
+            border: 1px solid #bbb;
+        }
+        th {
+            background: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+        tr:hover {
+            background: #e0f7fa;
+        }
+        .judul-tabel {
+            background: #4CAF50;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Latihan Tabel</h1>
+
+    <table>
+        <tr>
+            <th class="judul-tabel" colspan="3">Data Siswa</th>
+        </tr>
+        <tr>
+            <th>Nama</th>
+            <th>Umur</th>
+            <th>Kota</th>
+        </tr>
+        <tr>
+            <td>Jades</td>
+            <td>20</td>
+            <td>New York</td>
+        </tr>
+        <tr>
+            <td>Naswa</td>
+            <td>17</td>
+            <td>Palembang</td>
+        </tr>
+        <tr>
+            <td>Alif</td>
+            <td>17</td>
+            <td>Bandung</td>
+        </tr>
+    </table>
+</body>
+</html>
